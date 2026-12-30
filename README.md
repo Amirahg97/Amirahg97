@@ -30,7 +30,7 @@ An interactive analytics application that helps merchants understand orders, sal
 - Built API-backed analytics workflows and a web interface.
 - Tech stack: Python · FastAPI · Pandas · React · Docker
 
-[View Basira AI — public portfolio demo](https://github.com/Amirahg97/Basira-AI) · Includes bilingual documentation, demo screenshots, privacy safeguards, and automated backend/frontend tests.
+[Source code](https://github.com/Amirahg97/Basira-AI) · [Try Basira live](https://basira-ai-rh2h.onrender.com/) · Bilingual documentation, demo screenshots, privacy safeguards, and automated tests.
 
 ## Technical skills
 
