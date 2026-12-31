@@ -1,53 +1,69 @@
 # Amirah Alharbi
 
-**AI Specialist | Generative AI | LLMs & Multi-Agent Systems**
+**AI Specialist | Generative AI | Machine Learning | Multi-Agent Systems**
 
 Riyadh, Saudi Arabia · [LinkedIn](https://www.linkedin.com/in/amirah-alharbi-610868200)
 
-I build AI-powered applications that turn complex information into useful, actionable results. My focus is on agentic workflows, structured LLM outputs, backend development, and reliable AI systems.
+I build AI-powered applications that turn complex information into useful, actionable results. My focus is on agentic workflows, grounded analysis, machine learning, backend development, and reliable AI systems.
 
 Currently pursuing a **Diploma in Generative Artificial Intelligence at Saudi Electronic University**.
 
-## Selected projects
+## Featured AI projects
 
-### [SkillGap AI](https://github.com/Amirahg97/SkillGap-AI)
-**Multi-Agent Career Analysis System** · Collaborative project
+| Project | Focus | Explore |
+| --- | --- | --- |
+| **Basira AI 2.0** | Arabic merchant intelligence, forecasting & evidence-grounded analytics | [Code](https://github.com/Amirahg97/Basira-AI) · [Live demo](https://basira-ai-rh2h.onrender.com/) |
+| **SkillGap AI 2.0** | Multi-agent career analysis, bilingual skill matching & retrieval | [Code](https://github.com/Amirahg97/SkillGap-AI) · [Live demo](https://skillgap-ai-demo.onrender.com/) |
+| **Campus Affiliation AI** | Artificial neural network, binary classification & model evaluation | [Code](https://github.com/Amirahg97/Campus-Affiliation-AI) · [Live demo](https://campus-affiliation-ai.onrender.com/) |
 
-A system that analyzes candidate profiles and job requirements to identify skill gaps and recommend personalized learning plans.
+### [Basira AI 2.0](https://github.com/Amirahg97/Basira-AI)
+**Arabic merchant intelligence platform** · Independent project
 
-- Contributed the **Requirements Agent** and **Gap Analyzer Agent**, including deterministic skill-gap comparison.
-- Worked with structured outputs, agent coordination, and skill-coverage analysis.
-- Tech stack: Python · LangGraph · LangChain · Pydantic · FastAPI
+- Deterministic sales, order and inventory analytics; evidence-grounded LangGraph workflows and Arabic decision support.
+- Time-series forecasting, inventory risk simulation, anomaly detection and an interactive decision dashboard.
+- Reproducible benchmarks, automated tests, privacy safeguards and Arabic PDF reporting.
+- **Stack:** Python · FastAPI · Pandas · LangGraph · scikit-learn · PostgreSQL/pgvector · React · Docker.
 
-[View my contribution](https://github.com/Amirahg97/SkillGap-AI/commit/f198165b3b2c27accb9961a522c8a89046f29859)
+[Explore the live demo](https://basira-ai-rh2h.onrender.com/) · [Architecture and release guide](https://github.com/Amirahg97/Basira-AI/blob/main/docs/basira-2-release.md)
 
-### Basira AI (StorePilot)
-**Arabic AI-powered business assistant** · Independent project
+### [SkillGap AI 2.0](https://github.com/Amirahg97/SkillGap-AI)
+**Multi-agent career analysis system** · Collaborative project / personal engineering fork
 
-An interactive analytics application that helps merchants understand orders, sales, and inventory through Excel data, dashboards, natural-language questions, and PDF reports.
+- Original contribution: **Requirements Agent** and **Gap Analyzer Agent**, including deterministic skill comparison and evidence gaps.
+- Personal fork adds Arabic/English terminology matching, source validation, curated concept-vector cosine retrieval, practical learning roadmaps and report integrity checks.
+- Human-in-the-loop job selection, structured outputs, supervisor coordination and 67 offline tests verified for the 2.0 release.
+- **Stack:** Python · LangGraph · LangChain · Pydantic · FastAPI · JavaScript.
 
-- Combined deterministic data analysis with optional AI-assisted response generation.
-- Built API-backed analytics workflows and a web interface.
-- Tech stack: Python · FastAPI · Pandas · React · Docker
+[Explore the bilingual demo](https://skillgap-ai-demo.onrender.com/) · [Original contribution](https://github.com/Amirahg97/SkillGap-AI/commit/f198165b3b2c27accb9961a522c8a89046f29859)
 
-[Source code](https://github.com/Amirahg97/Basira-AI) · [Try Basira live](https://basira-ai-rh2h.onrender.com/) · Bilingual documentation, demo screenshots, privacy safeguards, and automated tests.
+### [Campus Affiliation AI](https://github.com/Amirahg97/Campus-Affiliation-AI)
+**Artificial neural network classification lab** · Independent educational project
+
+- Reproducible synthetic dataset, preprocessing, grouped train/validation/test partitioning and a Keras dense neural network.
+- Compared the trained ANN with majority and reference-rule baselines; achieved 99.21% held-out accuracy on synthetic data, with the reference rule performing slightly better.
+- Bilingual interactive model dashboard, learning curves, confusion matrix, browser inference and local REST API.
+- **Stack:** Python · TensorFlow/Keras · NumPy · Pandas · scikit-learn · FastAPI · JavaScript.
+
+[Explore the neural network lab](https://campus-affiliation-ai.onrender.com/) · [Evaluation and limitations](https://github.com/Amirahg97/Campus-Affiliation-AI#evaluation)
+
+> All hosted demos use synthetic data. They are portfolio and educational prototypes, not production decision systems. SkillGap's hosted demo does not call live language models; Campus Affiliation AI is not a real access-control or identity verification system.
 
 ## Technical skills
 
 | Area | Technologies & concepts |
 | --- | --- |
-| Generative AI | LLMs, prompt engineering, structured outputs, RAG fundamentals |
+| Generative AI | LLMs, prompt engineering, structured outputs, retrieval and grounding |
 | Agentic AI | LangGraph, LangChain, multi-agent workflows, human-in-the-loop |
 | Backend & APIs | Python, FastAPI, Pydantic, REST APIs |
-| Machine Learning | Data preprocessing, classification, model evaluation |
-| Deep Learning & NLP | ANN, CNN, RNN, LSTM, sentiment analysis |
-| Development | Git, GitHub, Docker, Google Colab, VS Code |
+| Machine Learning | Data preprocessing, classification, forecasting, anomaly detection, model evaluation |
+| Deep Learning & NLP | TensorFlow/Keras, ANN, CNN, RNN, LSTM, sentiment analysis |
+| Data & development | Pandas, SQL, PostgreSQL, Git, GitHub, Docker, automated testing |
 
 ## Current focus
 
 - Evaluating and improving the reliability of LLM-powered applications.
 - Building retrieval-augmented generation (RAG) and agentic AI solutions.
-- Strengthening testing, deployment, and production-ready engineering practices.
+- Strengthening machine learning experiments, testing, deployment, and engineering practices.
 
 ## Let's connect
 
